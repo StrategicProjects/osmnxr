@@ -53,7 +53,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/StrategicProjects/osmnxr/blob/main/inst/CITATION)
+[`inst/CITATION`](https://github.com/StrategicProjects/osmnxr/blob/v0.1.6/inst/CITATION)
 
 Boeing, G. (2025). Modeling and Analyzing Urban Networks and Amenities
 with OSMnx. Geographical Analysis, 57(4), 567-577.
