@@ -54,6 +54,10 @@ Authors:
 - Júlia Nascimento Barreto <juliabarreto@gd.seplag.pe.gov.br>
   ([ORCID](https://orcid.org/0009-0004-2851-7770)) \[translator\]
 
+- Hortênsia Nunes Braz de Oliveira
+  <hortensia.nunes@condepefidem.pe.gov.br>
+  ([ORCID](https://orcid.org/0009-0002-3638-7211))
+
 - Geoff Boeing ([ORCID](https://orcid.org/0000-0003-1851-6411)) (Author
   and copyright holder of 'OSMnx', the 'Python' library that this
   package ports to R) \[copyright holder\]

@@ -20,6 +20,9 @@
 - **Júlia Nascimento Barreto**. Author, translator.
   [](https://orcid.org/0009-0004-2851-7770)
 
+- **Hortênsia Nunes Braz de Oliveira**. Author.
+  [](https://orcid.org/0009-0002-3638-7211)
+
 - **[Geoff Boeing](https://geoffboeing.com/)**. Author, copyright
   holder. [](https://orcid.org/0000-0003-1851-6411)  
   Author and copyright holder of 'OSMnx', the 'Python' library that this
@@ -53,7 +56,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/StrategicProjects/osmnxr/blob/v0.1.6/inst/CITATION)
+[`inst/CITATION`](https://github.com/StrategicProjects/osmnxr/blob/main/inst/CITATION)
 
 Boeing, G. (2025). Modeling and Analyzing Urban Networks and Amenities
 with OSMnx. Geographical Analysis, 57(4), 567-577.
@@ -71,13 +74,14 @@ doi:10.1111/gean.70009
     }
 
 Leite A, Wasiliew M, Vasconcelos H, Amorim C, Bezerra D, Nascimento
-Barreto J (2026). *osmnxr: An R Port of OSMnx for OpenStreetMap Street
-Networks*. R package version 0.1.6. A port to R of OSMnx, by Geoff
-Boeing, <https://strategicprojects.github.io/osmnxr/>.
+Barreto J, Nunes Braz de Oliveira H (2026). *osmnxr: An R Port of OSMnx
+for OpenStreetMap Street Networks*. R package version 0.1.6. A port to R
+of OSMnx, by Geoff Boeing,
+<https://strategicprojects.github.io/osmnxr/>.
 
     @Manual{osmnxr,
       title = {{osmnxr}: An {R} Port of {OSMnx} for {OpenStreetMap} Street Networks},
-      author = {André Leite and Marcos Wasiliew and Hugo Vasconcelos and Carlos Amorim and Diogo Bezerra and Júlia {Nascimento Barreto}},
+      author = {André Leite and Marcos Wasiliew and Hugo Vasconcelos and Carlos Amorim and Diogo Bezerra and Júlia {Nascimento Barreto} and Hortênsia {Nunes Braz de Oliveira}},
       year = {2026},
       note = {R package version 0.1.6. A port to R of OSMnx, by Geoff Boeing},
       url = {https://strategicprojects.github.io/osmnxr/},

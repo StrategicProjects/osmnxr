@@ -2,6 +2,8 @@
 
 ## osmnxr 0.1.6
 
+CRAN release: 2026-11-30
+
 - **Credit.** osmnxr is a port of [OSMnx](https://osmnx.readthedocs.io/)
   by Geoff Boeing, and earlier releases understated that by calling it
   “inspired by” OSMnx. The title, description, README, website and
