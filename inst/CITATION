@@ -31,7 +31,8 @@ bibentry(
     person("Hugo", "Vasconcelos"),
     person("Carlos", "Amorim"),
     person("Diogo", "Bezerra"),
-    person("J\u00falia", "Nascimento Barreto")
+    person("J\u00falia", "Nascimento Barreto"),
+    person("Hort\u00eansia", "Nunes Braz de Oliveira")
   ),
   year    = format(Sys.Date(), "%Y"),
   note    = paste0("R package version ", meta$Version,

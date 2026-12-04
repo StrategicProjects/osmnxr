@@ -22,6 +22,9 @@ authors:
   - family-names: "Nascimento Barreto"
     given-names: "Júlia"
     orcid: "https://orcid.org/0009-0004-2851-7770"
+  - family-names: "Nunes Braz de Oliveira"
+    given-names: "Hortênsia"
+    orcid: "https://orcid.org/0009-0002-3638-7211"
 repository-code: "https://github.com/StrategicProjects/osmnxr"
 url: "https://strategicprojects.github.io/osmnxr/"
 license: MIT
